@@ -1,1 +1,1 @@
-# TelePoti
+Aiyta amr akta app jeikhane kisu akta hoy
